@@ -1,3 +1,8 @@
+Updated Note: 30 Nov, 2026
+
+This Repo is being Archived Today, as it does not serve any purpose other than historical reference and first version of our LettuceDine Project which is named as LettuceDine_1.0
+
+
 # LettuceDine | Premium Food Marketplace
 
 A sophisticated marketplace for food enthusiasts and vendors, now powered by **Streamlit** for a seamless, stable, and high-performance experience.
